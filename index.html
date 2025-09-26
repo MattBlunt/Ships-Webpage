@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Custom Web Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Header Section */
+        .header {
+            background-color: #000000;
+            border-bottom: 2px solid #dc2626;
+            padding: 1rem 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Navigation Tabs Section */
+        .nav-tabs {
+            background-color: #1a1a1a;
+            border-bottom: 1px solid #dc2626;
+        }
+
+        .nav-tabs .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #dc2626;
+        }
+
+        .tabs-placeholder {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .tab-item {
+            padding: 0.5rem 1rem;
+            background-color: #2a2a2a;
+            border: 1px solid #dc2626;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .tab-item:hover {
+            background-color: #dc2626;
+            color: #ffffff;
+        }
+
+        .tab-item.active {
+            background-color: #dc2626;
+            color: #ffffff;
+        }
+
+        /* Main Content */
+        .main-content {
+            min-height: 70vh;
+            padding: 3rem 0;
+        }
+
+        .content-section {
+            background-color: #1a1a1a;
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid #333333;
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            color: #dc2626;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #dc2626;
+            padding-bottom: 0.5rem;
+        }
+
+        .placeholder-text {
+            color: #cccccc;
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+
+        /* Main Navigation Links Section */
+        .main-links {
+            background-color: #2a2a2a;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #dc2626;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .link-item {
+            padding: 1rem;
+            background-color: #1a1a1a;
+            border: 1px solid #444444;
+            border-radius: 4px;
+            text-decoration: none;
+            color: #ffffff;
+            transition: all 0.3s ease;
+            display: block;
+        }
+
+        .link-item:hover {
+            border-color: #dc2626;
+            background-color: #2a2a2a;
+        }
+
+        .link-title {
+            color: #dc2626;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .link-description {
+            color: #cccccc;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #1a1a1a;
+            border-top: 2px solid #dc2626;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            text-align: center;
+            color: #cccccc;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-tabs .container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .tabs-placeholder {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .links-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <h1>Welcome to Your Custom Web Page</h1>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs Section -->
+    <nav class="nav-tabs">
+        <div class="container">
+            <div class="logo">Your Logo</div>
+            
+            <!-- TABS PLACEHOLDER - ADD YOUR TABS HERE -->
+            <div class="tabs-placeholder">
+                <a href="#" class="tab-item active">Home</a>
+                <a href="#" class="tab-item">About</a>
+                <a href="#" class="tab-item">Services</a>
+                <a href="#" class="tab-item">Portfolio</a>
+                <a href="#" class="tab-item">Contact</a>
+                <!-- Add more tabs here as needed -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Welcome Section -->
+            <section class="content-section">
+                <h2 class="section-title">Main Content Area</h2>
+                <p class="placeholder-text">This is your main content area. Replace this text with your actual content.</p>
+                <p>You can add any content here - text, images, forms, or any other HTML elements you need.</p>
+            </section>
+
+            <!-- Main Navigation Links Section -->
+            <section class="content-section">
+                <h2 class="section-title">Main Navigation Links</h2>
+                <p class="placeholder-text">Add your main navigation links below. Each link has a title and description area.</p>
+                
+                <!-- MAIN LINKS PLACEHOLDER - ADD YOUR LINKS HERE -->
+                <div class="main-links">
+                    <div class="links-grid">
+                        <a href="#" class="link-item">
+                            <div class="link-title">Link Title 1</div>
+                            <div class="link-description">Description for your first main navigation link</div>
+                        </a>
+                        
+                        <a href="#" class="link-item">
+                            <div class="link-title">Link Title 2</div>
+                            <div class="link-description">Description for your second main navigation link</div>
+                        </a>
+                        
+                        <a href="#" class="link-item">
+                            <div class="link-title">Link Title 3</div>
+                            <div class="link-description">Description for your third main navigation link</div>
+                        </a>
+                        
+                        <a href="#" class="link-item">
+                            <div class="link-title">Link Title 4</div>
+                            <div class="link-description">Description for your fourth main navigation link</div>
+                        </a>
+                        
+                        <!-- Add more links here as needed -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Additional Content Section -->
+            <section class="content-section">
+                <h2 class="section-title">Additional Content Section</h2>
+                <p class="placeholder-text">You can add more sections here as needed for your specific requirements.</p>
+                <p>This section can contain any additional content, forms, images, or other elements.</p>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Your Website Name. All rights reserved.</p>
+                <p>Customize this footer with your own information and links.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
